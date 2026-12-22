@@ -7,6 +7,13 @@ BiteWise is my final year project for a BSc in Computer Science and Software Eng
 > **Status:** working beta. Core tracking, barcode scanning and AI meal-photo analysis are built. Personalised recommendations, gamification and wearable integration are planned (see [Roadmap](#roadmap)).
 > **Not medical advice.** BiteWise is a tracking aid. AI meal analysis is an estimate and should never replace reading a label or following your doctor's advice.
 
+## Logging a meal
+
+| Meal entry | Daily summary |
+| --- | --- |
+| ![BiteWise food log with porridge entered, Breakfast selected and the portion set to Small.](docs/screenshots/log-food.jpeg) | ![BiteWise home screen with one meal logged and shortcuts to log food, record a symptom or check in.](docs/screenshots/daily-summary.jpeg) |
+| Choose the meal and portion size. Ingredients are optional. | The home screen shows one meal logged and offers a shortcut to record symptoms. |
+
 ## The problem
 
 IBS affects roughly 12% to 30% of people, and most people with IBS link their symptoms to what they eat. Food allergies add another layer: allergens hide on ingredient lists under unfamiliar names, such as casein for milk, tahini for sesame, albumen for egg or earthnut for peanut. Managing both means constantly tracking food, symptoms and stress, which is tiring to do on paper or in a generic notes app.
